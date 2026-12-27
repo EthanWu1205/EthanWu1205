@@ -34,6 +34,8 @@ Every repo below includes the working source, the exact recipes behind it, and a
 
 My teammate Shankar and I built a benchtop FlatSat prototype: Raspberry Pi and Arduino with an IMU sensor array, motion-triggered camera capture, OpenCV change maps, and telemetry sent to GitHub. We advanced to Phase 2 and assembled a functional 1U satellite with solar power, energy storage, and sensor payloads. This is real hardware, real sensors, and a real national competition result.
 
+## Featured: ULAB
+
 **[ULAB: High-Redshift Galaxies with JWST JADES](https://github.com/EthanWu1205/ulab-jwst-jades)** - Berkeley ULAB Physics and Astronomy, Fall 2026. Our group built Lyman-alpha dropout selection for F115W/F150W/F200W samples in JWST JADES catalogs and fit galaxy spectral energy distributions with BAGPIPES, aiming at about 200 photometric-redshift candidates in JADES DR5.
 
 ---
