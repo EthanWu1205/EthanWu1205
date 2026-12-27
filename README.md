@@ -2,14 +2,14 @@
 
 # Ethan Wu
 
-### I build AI creative tools people can actually use, poster systems, photo cleanup, beat-synced video, and $0-first deal tracking.
+### I build creative tools people can actually use, poster systems, photo cleanup, beat-synced video, and $0-first deal tracking.
 
-**UC Berkeley Physics · Builder · Design × AI × Product**
+**UC Berkeley Physics · Builder · Design x Product**
 
 [![GitHub](https://img.shields.io/badge/GitHub-EthanWu1205-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EthanWu1205)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![AI Creation](https://img.shields.io/badge/AI_Creation-111111?style=for-the-badge)
+![Media](https://img.shields.io/badge/Media-111111?style=for-the-badge)
 ![Design Systems](https://img.shields.io/badge/Design_Systems-111111?style=for-the-badge)
 
 </div>
@@ -22,9 +22,9 @@ I study physics at UC Berkeley, but what I love building is **people-facing prod
 
 My rule for every project here:
 
-> **Don't simplify the idea into a toy. Study how the reference was actually made, texture, timing, typography, motion, then ship at that level, or cut it.**
+> **Don't simplify the idea. Study how the reference was actually made, texture, timing, typography, motion, then ship at that level, or cut it.**
 
-Every repo below includes the working source, the exact prompts/recipes behind it, and an honest quality checklist. No vague demos. If a style failed its test, I deleted it and said so.
+Every repo below includes the working source, the exact recipes behind it, and an honest quality checklist. No vague demos. If a style failed its test, I deleted it and said so.
 
 ---
 
@@ -65,18 +65,18 @@ Every repo below includes the working source, the exact prompts/recipes behind i
 
 | Project | What it does | What's inside | Stack |
 |---|---|---|---|
-| **[Poster Studio](https://github.com/EthanWu1205/poster-studio)** | Upload one image, get posters in every style in the library, scene-first, text-outside-frame, halftone, marquee, split, fluted glass, brutalist, subject-in-letters, sports micrographics | Static app, style library, gallery, brief builder, 250-line master prompt with exact ratios + QC | HTML / CSS / JS |
-| **[Spy-Noir MV Studio](https://github.com/EthanWu1205/spy-noir-mv-studio)** | One character image → 13-second hand-drawn spy-noir music video, 132 BPM, beat-synced hits | App source, upload → generate → gallery flow, 399-line reproducible master prompt | TypeScript / React |
-| **[4K Photo Studio](https://github.com/EthanWu1205/4k-photo-studio)** | Same photo back, only clearer, identity, pose, framing and colors locked, no plastic skin | App source, verbatim 4K prompt, dehaze recipe, before/after + flaw check | TypeScript / React |
+| **[Poster Studio](https://github.com/EthanWu1205/poster-studio)** | Upload one image, get posters in every style in the library, scene-first, text-outside-frame, halftone, marquee, split, fluted glass, brutalist, subject-in-letters, sports micrographics | Static app, style library, gallery, brief tool, 250-line design notes with exact ratios + QC | HTML / CSS / JS |
+| **[Spy-Noir MV Studio](https://github.com/EthanWu1205/spy-noir-mv-studio)** | One character image → 13-second hand-drawn spy-noir music video, 132 BPM, beat-synced hits | App source, upload, build, gallery flow, 399-line reproducible design notes | TypeScript / React |
+| **[4K Photo Studio](https://github.com/EthanWu1205/4k-photo-studio)** | Same photo back, only clearer, identity, pose, framing and colors locked, no plastic skin | App source, 4K cleanup notes, dehaze recipe, before/after + flaw check | TypeScript / React |
 | **[Coupon Collection](https://github.com/EthanWu1205/coupon-collection)** | $0-first deal tracker: truly free in one tab, still-pay discounts flagged in another, never mixed, never an invented code | App source, verified-offer data model, public-codes doc checked against official brand pages | TypeScript / React |
-| **[muse-pulse](https://github.com/EthanWu1205/muse-pulse)** | One number for your Muse usage, a glanceable personal AI usage tracker | Product research, design, and build | JavaScript |
+| **[muse-pulse](https://github.com/EthanWu1205/muse-pulse)** | One number for your Muse usage, a glanceable Muse usage tracker | Product research, design, and build | JavaScript |
 
 ---
 
 ## How I work
 
 - Sample first, at full finish. One real example judged hard before any batch. Hook, finish, and grasp are judged separately.
-- Exact recipes, not vibes. Ratios, type sizes, texture values, negative prompts, and pass/fail QC, written so another builder (or another AI) can reproduce the level cold.
+- Exact recipes, not vibes. Ratios, type sizes, texture values, and pass/fail QC, written so the level can be reproduced cold.
 - Honest flaws, stated up front. Every sample here ships with what is still wrong with it. A style that doesn't work gets deleted, not defended.
 - $0-first. Free tools, free tiers, verified terms. If a step costs money, find the free route or say so.
 - Global, English-first. Built for anyone, anywhere, dense, walkable, international energy over local defaults.
@@ -84,8 +84,8 @@ Every repo below includes the working source, the exact prompts/recipes behind i
 ## Toolbox
 
 Building: TypeScript · React · HTML/CSS/JS · SQLite/Drizzle · Bun
-AI creation: image generation/editing · video generation · prompt systems · identity-locked cleanup
-Design: editorial typography · halftone/grain print texture · scene-first composition · motion with purpose · anti-AI-slop interfaces
+Media: image editing · video · design systems · identity-locked cleanup
+Design: editorial typography · halftone/grain print texture · scene-first composition · motion with purpose · clean interfaces
 Product: people-facing tools · deal/giveaway verification · sponsorship & marketplace thinking
 
 ---
